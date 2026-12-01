@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64" role="img" aria-label="oa-software.com">
+<rect x="1" y="1" width="298" height="62" rx="12" fill="#121a24" stroke="#5FA2F5" stroke-width="2"/>
+<text x="24" y="30" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">oa-software.com</text>
+<text x="24" y="50" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#AFC3DA">Publisher site</text>
+<text x="276" y="40" text-anchor="end" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="22" fill="#FFFFFF">&#8594;</text>
+</svg>

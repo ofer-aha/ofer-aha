@@ -1,4 +1,17 @@
 <!-- ═══════════════════════════════════════════════════════════ -->
+<!--                     OA-SOFTWARE BANNER                    -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<a href="https://oa-software.com"><img src="banner.svg" alt="OA-SOFTWARE - CAD tools that work in Hebrew" width="100%"></a>
+
+<div align="center">
+
+<a href="https://hebrix.co.il"><img src="btn-hebrix.svg" alt="HEBrix - Hebrew for AutoCAD &amp; AutoCAD LT" height="56"></a>
+&nbsp;
+<a href="https://oa-software.com"><img src="btn-oa.svg" alt="oa-software.com" height="56"></a>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
 <!--                     HEADER                                -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 <div align="center">
@@ -11,7 +24,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/ofer-aha?label=Follow&style=social)](https://github.com/ofer-aha?tab=followers)
 &nbsp;
-![Profile views](https://komarev.com/ghpvc/?username=ofer-aha&style=flat&color=blueviolet)
+![Profile views](https://komarev.com/ghpvc/?username=ofer-aha&style=flat&color=2F80ED)
 
 </div>
 
@@ -30,7 +43,7 @@
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- ══════════════════════════════════════════════════════════ -->
 <!--                     ABOUT                                 -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
@@ -47,7 +60,7 @@
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- ════════════════════════════════════════════════════════════ -->
 <!--                     TECH STACK                            -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
@@ -80,9 +93,15 @@
 
 <!-- ═══════════════════════════════════════════════════════════ -->
 <!--                     PROJECTS                              -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- ══════════════════════════════════════════════════════════ -->
 
 ## 📦 Projects
+
+### 🎯 OA-SOFTWARE
+
+| Product | Stack | What it does |
+|------|-------|-------------|
+| [**HEBrix**](https://hebrix.co.il) 🔒 commercial | `.NET 10` · `WPF` · `AutoCAD .NET API` · `Cloudflare Workers` | Hebrew text for AutoCAD & AutoCAD LT — fixes reversed text, legacy encodings and SHX fonts. Published by [OA-SOFTWARE](https://oa-software.com) |
 
 ### 🌐 Web & Browser-based
 
@@ -119,18 +138,18 @@
 
 <!-- ═══════════════════════════════════════════════════════════ -->
 <!--                     STATS                                 -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<!-- ══════════════════════════════════════════════════════════ -->
 
 ## 📊 By the Numbers
 
 <div align="center">
 
 <a href="https://github.com/ofer-aha">
-  <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ofer-aha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
+  <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ofer-aha&show_icons=true&hide_border=true&bg_color=121a24&title_color=5FA2F5&text_color=AFC3DA&icon_color=2F80ED&rank_icon=github">
 </a>
 &nbsp;
 <a href="https://github.com/ofer-aha">
-  <img height="160" alt="Top languages" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=ofer-aha&layout=compact&theme=tokyonight&hide_border=true">
+  <img height="160" alt="Top languages" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=ofer-aha&layout=compact&hide_border=true&bg_color=121a24&title_color=5FA2F5&text_color=AFC3DA&icon_color=2F80ED">
 </a>
 
 </div>
@@ -146,5 +165,7 @@
 Got a repetitive workflow? A Windows annoyance? An idea for a tiny tool?
 
 > 👉 [Open an issue](https://github.com/ofer-aha/ofer-aha/issues) and let's chat!
+
+🌐 [oa-software.com](https://oa-software.com) &nbsp;·&nbsp; 🎯 [hebrix.co.il](https://hebrix.co.il) &nbsp;·&nbsp; ✉️ [info@oa-software.com](mailto:info@oa-software.com)
 
 Always happy to talk automation, dev workflows, and making things just *work*. 🚀
